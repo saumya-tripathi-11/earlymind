@@ -1,0 +1,58 @@
+{
+  "Chunu-Munnu": [
+    {
+      "date": "2026-03-30 14:34",
+      "score": 0.299,
+      "label": "Low Risk",
+      "level": "low",
+      "mode": "Multimodal",
+      "age": 25,
+      "rf": 0.0065,
+      "cnn": 0.7378,
+      "audio": null,
+      "aq_score": 3
+    }
+  ],
+  "Penguin": [
+    {
+      "date": "2026-03-30 14:37",
+      "score": 0.0051,
+      "label": "Low Risk",
+      "level": "low",
+      "mode": "Multimodal",
+      "age": 25,
+      "rf": 0.0065,
+      "cnn": 0.0031,
+      "audio": null,
+      "aq_score": 3
+    }
+  ],
+  "Chanchal": [
+    {
+      "date": "2026-03-30 16:26",
+      "score": 0.3688,
+      "label": "Low Risk",
+      "level": "low",
+      "mode": "Multimodal",
+      "age": 25,
+      "rf": 0.0065,
+      "cnn": 0.9124,
+      "audio": null,
+      "aq_score": 3
+    }
+  ],
+  "Yashu YAshu": [
+    {
+      "date": "2026-03-30 16:38",
+      "score": 0.0913,
+      "label": "Low Risk",
+      "level": "low",
+      "mode": "Trimodal",
+      "age": 25,
+      "rf": 0.0065,
+      "cnn": 0.0171,
+      "audio": 0.335,
+      "aq_score": 3
+    }
+  ]
+}

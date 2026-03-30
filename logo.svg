@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" rx="40" fill="url(#bg)"/>
+
+  <!-- Glow circle -->
+  <circle cx="200" cy="170" r="130" fill="url(#glow)"/>
+
+  <!-- Brain outline - simplified stylised brain shape -->
+  <!-- Left hemisphere -->
+  <path d="M200 110
+    C175 108, 148 115, 132 132
+    C116 149, 112 170, 118 188
+    C122 200, 128 208, 130 218
+    C132 230, 128 242, 134 250
+    C140 258, 154 258, 162 252
+    C168 248, 170 242, 174 238
+    C178 234, 184 232, 190 232
+    L198 232 L198 110 Z"
+    fill="none" stroke="url(#green)" stroke-width="3.5"
+    stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Right hemisphere -->
+  <path d="M200 110
+    C225 108, 252 115, 268 132
+    C284 149, 288 170, 282 188
+    C278 200, 272 208, 270 218
+    C268 230, 272 242, 266 250
+    C260 258, 246 258, 238 252
+    C232 248, 230 242, 226 238
+    C222 234, 216 232, 210 232
+    L202 232 L202 110 Z"
+    fill="none" stroke="url(#green)" stroke-width="3.5"
+    stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Center divide -->
+  <line x1="200" y1="112" x2="200" y2="230"
+        stroke="url(#green)" stroke-width="2" opacity="0.4"
+        stroke-dasharray="6 4"/>
+
+  <!-- Neural connection dots - left side -->
+  <circle cx="148" cy="148" r="4" fill="#6ee7b7" opacity="0.9"/>
+  <circle cx="134" cy="172" r="3" fill="#6ee7b7" opacity="0.7"/>
+  <circle cx="140" cy="198" r="4" fill="#6ee7b7" opacity="0.9"/>
+  <circle cx="152" cy="220" r="3" fill="#6ee7b7" opacity="0.6"/>
+  <circle cx="168" cy="170" r="3.5" fill="#a5b4fc" opacity="0.8"/>
+  <circle cx="160" cy="192" r="3" fill="#a5b4fc" opacity="0.7"/>
+
+  <!-- Neural connection dots - right side -->
+  <circle cx="252" cy="148" r="4" fill="#6ee7b7" opacity="0.9"/>
+  <circle cx="266" cy="172" r="3" fill="#6ee7b7" opacity="0.7"/>
+  <circle cx="260" cy="198" r="4" fill="#6ee7b7" opacity="0.9"/>
+  <circle cx="248" cy="220" r="3" fill="#6ee7b7" opacity="0.6"/>
+  <circle cx="232" cy="170" r="3.5" fill="#a5b4fc" opacity="0.8"/>
+  <circle cx="240" cy="192" r="3" fill="#a5b4fc" opacity="0.7"/>
+
+  <!-- Neural connection lines - left -->
+  <line x1="148" y1="148" x2="168" y2="170" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="134" y1="172" x2="168" y2="170" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="140" y1="198" x2="160" y2="192" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="168" y1="170" x2="160" y2="192" stroke="#a5b4fc" stroke-width="1" opacity="0.35"/>
+
+  <!-- Neural connection lines - right -->
+  <line x1="252" y1="148" x2="232" y2="170" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="266" y1="172" x2="232" y2="170" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="260" y1="198" x2="240" y2="192" stroke="#6ee7b7" stroke-width="1" opacity="0.35"/>
+  <line x1="232" y1="170" x2="240" y2="192" stroke="#a5b4fc" stroke-width="1" opacity="0.35"/>
+
+  <!-- Center pulse dot -->
+  <circle cx="200" cy="170" r="5" fill="url(#green)" opacity="1"/>
+  <circle cx="200" cy="170" r="9" fill="none" stroke="url(#green)" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="200" cy="170" r="14" fill="none" stroke="url(#green)" stroke-width="1" opacity="0.25"/>
+
+  <!-- EarlyMind text -->
+  <text x="200" y="298"
+        font-family="Georgia, serif"
+        font-size="34"
+        font-weight="700"
+        fill="white"
+        text-anchor="middle"
+        letter-spacing="1">EarlyMind</text>
+
+  <!-- Tagline -->
+  <text x="200" y="322"
+        font-family="Arial, sans-serif"
+        font-size="12"
+        fill="#6ee7b7"
+        text-anchor="middle"
+        letter-spacing="3"
+        font-weight="400">ASD SCREENING AI</text>
+
+  <!-- Subtle bottom bar -->
+  <rect x="160" y="338" width="80" height="2" rx="1" fill="url(#green)" opacity="0.4"/>
+</svg>
